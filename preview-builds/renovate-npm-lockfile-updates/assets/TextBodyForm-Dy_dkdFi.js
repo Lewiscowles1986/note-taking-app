@@ -1,1 +1,0 @@
-import{j as i}from"./index-D00IRT-m.js";import{R as p}from"./SwaggerBlock-B_pa4tUH.js";import"./code-xml-CGnHhSPb.js";import"./copy-5J85NRLL.js";import"./server-DFiuxALg.js";import"./rotate-ccw-C77stVub.js";function f({value:o,lang:t,testId:r,onChange:m}){return i.jsx(p,{value:o,lang:t,onChange:m,testId:r})}export{f as default};
